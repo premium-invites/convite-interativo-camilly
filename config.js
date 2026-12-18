@@ -160,6 +160,8 @@ window.CONFIG = {
   // Nenhuma destas posições precisa ser alterada para os botões Glass automáticos.
   // Copie estes dois blocos e substitua os correspondentes no config.js.
 // IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
+// Copie estes dois blocos e substitua os correspondentes no config.js.
+// IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
 hotspots: {
   "confirm": {
     "left": 11.3,
@@ -204,8 +206,8 @@ hotspots: {
     "height": 13.5
   },
   "pix": {
-    "left": 23,
-    "top": 80,
+    "left": 23.4,
+    "top": 81.67,
     "width": 54,
     "height": 7
   },
@@ -222,10 +224,10 @@ hotspots: {
     "height": 7.33
   },
   "voltarPresentes": {
-    "left": 17.25,
-    "top": 68.96,
-    "width": 64.71,
-    "height": 7.11
+    "left": 10.52,
+    "top": 65.95,
+    "width": 77.58,
+    "height": 11.79
   },
   "contatoInfo": {
     "left": 34.81,
@@ -277,6 +279,7 @@ hotspots: {
   }
 },
 
+
   // 11. COMO APARECEM BOTÕES DENTRO DAS ARTES (Voltar/Pix/Contato)
   // Se a arte já tiver "Voltar" desenhado, deixe falso.
   botoesNasArtes: {
@@ -291,7 +294,7 @@ hotspots: {
   // "glass" = o navegador desenha o botão com efeito Liquid Glass.
   // "utilitario" = botão simples visível (bom para "Voltar" e "Copiar Pix").
   // Você pode alterar cada valor AQUI ou pelo editor ?editor=1.
-  aparenciaBotoes: {
+aparenciaBotoes: {
   "confirm": "invisivel",
   "map": "invisivel",
   "gift": "invisivel",
@@ -311,7 +314,7 @@ hotspots: {
   "abrirMapa": "invisivel",
   "voltarLocalizacao": "invisivel"
 },
-  // 13. TEXTOS
+   // 13. TEXTOS
   textos: {
     abrir: "Toque para abrir",
     confirmar: "Confirmar presença",
