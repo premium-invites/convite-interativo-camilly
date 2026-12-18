@@ -17,21 +17,21 @@
    =========================================================================== */
 window.CONFIG = {
   // 1. IDENTIDADE DO EVENTO
-  nome: "Camille",
+  nome: "Camilly",
   idade: "", // PENDENTE: não presumir idade
   dataEvento: "2027-04-17T17:00:00-03:00", // ISO com fuso do local do evento
   local: "Rua Horácio Manoel Vieira, 443, Jardim Paulista, Guarulhos/SP",
 
   // 2. CONTATOS E LINKS (substituir os exemplos, não reutilizar dados de clientes)
   whatsapp: {
-    numero: "", // PENDENTE: DDI + DDD + número, somente dígitos
-    mensagem: "Olá, gostaria de confirmar minha presença no aniversário da Camille.",
-    mensagemRecusa: "Olá! Agradeço pelo convite, mas infelizmente não poderei comparecer ao aniversário da Camille."
+    numero: "5511940712549", // PENDENTE: DDI + DDD + número, somente dígitos
+    mensagem: "Olá, gostaria de confirmar minha presença no aniversário da Camilly.",
+    mensagemRecusa: "Olá! Agradeço pelo convite, mas infelizmente não poderei comparecer ao aniversário da Camilly."
   },
   mapa: "https://www.google.com/maps/search/?api=1&query=Rua%20Hor%C3%A1cio%20Manoel%20Vieira%2C%20443%2C%20Jardim%20Paulista%2C%20Guarulhos%2FSP%2C%20Brasil", // busca pelo endereço da arte; conferir o ponto antes de publicar
   contatoStudio: {
     numero: "5588988692212", // WhatsApp do estúdio para o pop-up Info
-    mensagem: "Olá, vim pelo convite da Camille e gostaria de conhecer os convites da Premium Invites."
+    mensagem: "Olá, vim pelo convite da Camilly e gostaria de conhecer os convites da Premium Invites."
   },
   album: {
     ativo: false, // true APENAS quando o álbum tiver sido contratado
