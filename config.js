@@ -158,27 +158,124 @@ window.CONFIG = {
   // funcionalidades ativas. Com layout manual, vale o que está abaixo.
   // O editor ?editor=1 permite ARRASTAR e REDIMENSIONAR, depois COPIAR O CÓDIGO.
   // Nenhuma destas posições precisa ser alterada para os botões Glass automáticos.
-  hotspots: {
-    confirm: {left:11.3,top:48.4,width:25.1,height:14.3},
-    map: {left:37.1,top:48.4,width:25.2,height:14.3},
-    gift: {left:62.9,top:48.4,width:25.2,height:14.3},
-    dress: {left:50.1,top:62.3,width:25.5,height:14.4},
-    manual: {left:23.0,top:62.3,width:25.7,height:14.4},
-    album: {left:38,top:80,width:24,height:13.5},
-    info: {left:43.7,top:84.6,width:12.1,height:6.8},
-    pix: {left:23,top:80,width:54,height:7},
-    voltarManual: {left:22,top:88,width:56,height:7},
-    voltarDress: {left:22,top:88,width:56,height:7},
-    voltarPresentes: {left:22,top:88,width:56,height:7},
-    contatoInfo: {left:17,top:78,width:66,height:10},
-    fecharInfo: {left:84,top:3,width:12,height:9},
-    confirmarSim:{left:12.6,top:47.4,width:35.7,height:20.1},
-    confirmarNao:{left:50.8,top:47.4,width:35.7,height:20.1},
-    voltarConfirmacao:{left:22.1,top:72.8,width:55.6,height:8.3},
-    abrirMapa:{left:18.3,top:61.5,width:62.8,height:10.1},
-    voltarLocalizacao:{left:20.9,top:76.5,width:58.3,height:7.6},
-    contador: {left:20,top:46,width:60,height:9}
+  // Copie estes dois blocos e substitua os correspondentes no config.js.
+// IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
+hotspots: {
+  "confirm": {
+    "left": 11.3,
+    "top": 48.4,
+    "width": 25.1,
+    "height": 14.3
   },
+  "map": {
+    "left": 37.1,
+    "top": 48.4,
+    "width": 25.2,
+    "height": 14.3
+  },
+  "gift": {
+    "left": 62.9,
+    "top": 48.4,
+    "width": 25.2,
+    "height": 14.3
+  },
+  "dress": {
+    "left": 50.1,
+    "top": 62.3,
+    "width": 25.5,
+    "height": 14.4
+  },
+  "manual": {
+    "left": 23,
+    "top": 62.3,
+    "width": 25.7,
+    "height": 14.4
+  },
+  "info": {
+    "left": 43.7,
+    "top": 84.6,
+    "width": 12.1,
+    "height": 6.8
+  },
+  "album": {
+    "left": 38,
+    "top": 80,
+    "width": 24,
+    "height": 13.5
+  },
+  "pix": {
+    "left": 23,
+    "top": 80,
+    "width": 54,
+    "height": 7
+  },
+  "voltarManual": {
+    "left": 20.02,
+    "top": 77.87,
+    "width": 58.57,
+    "height": 7.11
+  },
+  "voltarDress": {
+    "left": 20.02,
+    "top": 75.75,
+    "width": 59.56,
+    "height": 7.33
+  },
+  "voltarPresentes": {
+    "left": 17.25,
+    "top": 68.96,
+    "width": 64.71,
+    "height": 7.11
+  },
+  "contatoInfo": {
+    "left": 34.81,
+    "top": 64.64,
+    "width": 56.41,
+    "height": 8.56
+  },
+  "fecharInfo": {
+    "left": 84,
+    "top": 3,
+    "width": 12,
+    "height": 9
+  },
+  "contador": {
+    "left": 20,
+    "top": 46,
+    "width": 60,
+    "height": 9
+  },
+  "confirmarSim": {
+    "left": 12.6,
+    "top": 47.4,
+    "width": 35.7,
+    "height": 20.1
+  },
+  "confirmarNao": {
+    "left": 50.8,
+    "top": 47.4,
+    "width": 35.7,
+    "height": 20.1
+  },
+  "voltarConfirmacao": {
+    "left": 22.1,
+    "top": 72.8,
+    "width": 55.6,
+    "height": 8.3
+  },
+  "abrirMapa": {
+    "left": 18.3,
+    "top": 61.5,
+    "width": 62.8,
+    "height": 10.1
+  },
+  "voltarLocalizacao": {
+    "left": 20.9,
+    "top": 76.5,
+    "width": 58.3,
+    "height": 7.6
+  }
+},
 
   // 11. COMO APARECEM BOTÕES DENTRO DAS ARTES (Voltar/Pix/Contato)
   // Se a arte já tiver "Voltar" desenhado, deixe falso.
@@ -195,26 +292,25 @@ window.CONFIG = {
   // "utilitario" = botão simples visível (bom para "Voltar" e "Copiar Pix").
   // Você pode alterar cada valor AQUI ou pelo editor ?editor=1.
   aparenciaBotoes: {
-    confirm: "invisivel",
-    map: "invisivel",
-    gift: "invisivel",
-    dress: "invisivel",
-    manual: "invisivel",
-    album: "invisivel",
-    info: "invisivel",      // Sempre clicável
-    pix: "invisivel",
-    voltarManual: "invisivel",
-    voltarDress: "invisivel",
-    voltarPresentes: "invisivel",
-    contatoInfo: "invisivel",
-    fecharInfo: "invisivel",
-    confirmarSim: "invisivel",
-    confirmarNao: "invisivel",
-    voltarConfirmacao: "invisivel",
-    abrirMapa: "invisivel",
-    voltarLocalizacao: "invisivel"
-  },
-
+  "confirm": "invisivel",
+  "map": "invisivel",
+  "gift": "invisivel",
+  "dress": "invisivel",
+  "manual": "invisivel",
+  "album": "invisivel",
+  "info": "invisivel",
+  "pix": "invisivel",
+  "voltarManual": "invisivel",
+  "voltarDress": "invisivel",
+  "voltarPresentes": "invisivel",
+  "contatoInfo": "invisivel",
+  "fecharInfo": "glass",
+  "confirmarSim": "invisivel",
+  "confirmarNao": "invisivel",
+  "voltarConfirmacao": "invisivel",
+  "abrirMapa": "invisivel",
+  "voltarLocalizacao": "invisivel"
+},
   // 13. TEXTOS
   textos: {
     abrir: "Toque para abrir",
