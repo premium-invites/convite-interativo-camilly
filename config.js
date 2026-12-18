@@ -162,6 +162,8 @@ window.CONFIG = {
 // IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
 // Copie estes dois blocos e substitua os correspondentes no config.js.
 // IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
+// Copie estes dois blocos e substitua os correspondentes no config.js.
+// IMPORTANTE: mantenha principal.layout: "manual" para respeitar as posições editadas.
 hotspots: {
   "confirm": {
     "left": 11.3,
@@ -206,10 +208,10 @@ hotspots: {
     "height": 13.5
   },
   "pix": {
-    "left": 23.4,
-    "top": 81.67,
-    "width": 54,
-    "height": 7
+    "left": 20.42,
+    "top": 71.42,
+    "width": 58.16,
+    "height": 5.66
   },
   "voltarManual": {
     "left": 20.02,
@@ -224,10 +226,10 @@ hotspots: {
     "height": 7.33
   },
   "voltarPresentes": {
-    "left": 10.52,
-    "top": 65.95,
-    "width": 77.58,
-    "height": 11.79
+    "left": 24.18,
+    "top": 81.76,
+    "width": 51.44,
+    "height": 5.88
   },
   "contatoInfo": {
     "left": 34.81,
@@ -279,6 +281,26 @@ hotspots: {
   }
 },
 
+aparenciaBotoes: {
+  "confirm": "invisivel",
+  "map": "invisivel",
+  "gift": "invisivel",
+  "dress": "invisivel",
+  "manual": "invisivel",
+  "album": "invisivel",
+  "info": "invisivel",
+  "pix": "invisivel",
+  "voltarManual": "invisivel",
+  "voltarDress": "invisivel",
+  "voltarPresentes": "invisivel",
+  "contatoInfo": "invisivel",
+  "fecharInfo": "glass",
+  "confirmarSim": "invisivel",
+  "confirmarNao": "invisivel",
+  "voltarConfirmacao": "invisivel",
+  "abrirMapa": "invisivel",
+  "voltarLocalizacao": "invisivel"
+},
 
   // 11. COMO APARECEM BOTÕES DENTRO DAS ARTES (Voltar/Pix/Contato)
   // Se a arte já tiver "Voltar" desenhado, deixe falso.
@@ -294,6 +316,7 @@ hotspots: {
   // "glass" = o navegador desenha o botão com efeito Liquid Glass.
   // "utilitario" = botão simples visível (bom para "Voltar" e "Copiar Pix").
   // Você pode alterar cada valor AQUI ou pelo editor ?editor=1.
+
 aparenciaBotoes: {
   "confirm": "invisivel",
   "map": "invisivel",
